@@ -1,0 +1,34 @@
+﻿# Dataset and quarantined images
+dataset/
+quarantine/
+
+# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local test images (project root only)
+/*.jpg
+/*.jpeg
+/*.png
+/*.webp
+/*.avif
+/desktop.ini
+
+# Training resume checkpoint and generated caches
+outputs/models/latest_training_checkpoint.pth
+outputs/feature_cache/
+
+# Files containing local dataset paths
+results/train_val_split.csv
+outputs/evaluation/test_predictions.csv
+
+# Local dataset audit files
+results/*.csv
+results/sequence_audit/
+
+# Evaluation files that may contain local paths
+outputs/evaluation/test_predictions.csv
+outputs/evaluation/skipped_images.txt

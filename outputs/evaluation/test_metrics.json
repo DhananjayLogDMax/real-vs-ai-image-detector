@@ -1,0 +1,60 @@
+{
+    "model": "EfficientNet-B0",
+    "best_checkpoint_epoch": 3,
+    "validation_accuracy": 0.9501460158531497,
+    "validation_loss": 0.13222090791154018,
+    "images_discovered": 11992,
+    "images_evaluated": 11992,
+    "images_skipped": 0,
+    "actual_class_counts": {
+        "Real": 5997,
+        "AI-generated": 5995
+    },
+    "predicted_class_counts": {
+        "Real": 6043,
+        "AI-generated": 5949
+    },
+    "accuracy": 0.9481320880587059,
+    "roc_auc": 0.9887993065200936,
+    "classification_report": {
+        "Real": {
+            "precision": 0.9447294390203541,
+            "recall": 0.951975987993997,
+            "f1-score": 0.9483388704318937,
+            "support": 5997.0
+        },
+        "AI-generated": {
+            "precision": 0.9515885022692889,
+            "recall": 0.9442869057547957,
+            "f1-score": 0.9479236436704621,
+            "support": 5995.0
+        },
+        "accuracy": 0.9481320880587059,
+        "macro avg": {
+            "precision": 0.9481589706448215,
+            "recall": 0.9481314468743963,
+            "f1-score": 0.948131257051178,
+            "support": 11992.0
+        },
+        "weighted avg": {
+            "precision": 0.948158398674904,
+            "recall": 0.9481320880587059,
+            "f1-score": 0.9481312916764916,
+            "support": 11992.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            5709,
+            288
+        ],
+        [
+            334,
+            5661
+        ]
+    ],
+    "class_mapping": {
+        "real": 0,
+        "fake": 1
+    }
+}
